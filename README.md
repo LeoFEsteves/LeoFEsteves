@@ -1,2 +1,1 @@
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=LeoFEsteves&show_icons=true&theme=dark&bg_color=1c1c1c&title_color=00ff00&icon_color=00ff00&text_color=ffffff)<br>
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=LeoFEsteves&layout=compact&langs_count=6&theme=dark&bg_color=1c1c1c&title_color=00ff00&icon_color=00ff00&text_color=ffffff)
+
